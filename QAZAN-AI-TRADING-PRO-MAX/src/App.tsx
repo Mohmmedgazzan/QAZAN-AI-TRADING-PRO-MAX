@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { apiClient } from '@/api/client';
+// import { apiClient } from '@/api/client';
 import { AppShell } from '@/components/AppShell';
 import { AIAnalysisSection } from '@/components/sections/AIAnalysisSection';
 import { BacktestingSection } from '@/components/sections/BacktestingSection';
@@ -32,11 +32,8 @@ class AppErrorBoundary extends React.Component<
   }
 
   componentDidCatch(error: Error, info: React.ErrorInfo) {
-    void apiClient.reportClientError(
-      error.message,
-      info.componentStack?.slice(0, 450) || 'ReactErrorBoundary',
-      'CRITICAL',
-    );
+    // تم تعطيل هذا الاستدعاء لأن الملف غير موجود
+    console.error('App Error:', error.message, info.componentStack?.slice(0, 450) || 'ReactErrorBoundary');
   }
 
   render() {
