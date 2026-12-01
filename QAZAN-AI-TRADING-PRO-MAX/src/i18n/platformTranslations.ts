@@ -1,0 +1,16 @@
+export const platformTranslations = {}
+export type SectionId = 
+  | 'dashboard'
+  | 'market-overview'
+  | 'live-charts'
+  | 'ai-analysis'
+  | 'market-structure'
+  | 'liquidity-analysis'
+  | 'smart-money'
+  | 'candle-prediction'
+  | 'trade-scanner'
+  | 'risk-management'
+  | 'backtesting'
+  | 'paper-trading'
+  | 'economic-calendar'
+  | 'settings'
