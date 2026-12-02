@@ -1,0 +1,11 @@
+export const getRuntimePlatform = () => 'web';
+export const isNativePlatform = () => false;
+export const getConfiguredBackendOrigin = () => localStorage.getItem('backend_origin') || '';
+export const setConfiguredBackendOrigin = (url: string) => localStorage.setItem('backend_origin', url);
+export const checkNetworkNow = async () => true;
+export const PREF_KEYS = { backendOrigin: 'backend_origin' };
+export const setPreference = (k: string, v: string) => localStorage.setItem(k, v);
+export const subscribeNetworkChanges = () => () => {};
+export const resetConfiguredBackendOrigin = () => localStorage.removeItem('backend_origin');
+export const hideNativeSplashScreen = () => {};
+export const hydrateNativePreferences = () => {};
